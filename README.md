@@ -155,9 +155,16 @@ plt.show()
 
 <img width="355" height="632" alt="Screenshot 2026-11-28 132642" src="https://github.com/user-attachments/assets/b697bc30-8847-4950-974d-1a2d473dc957" />
 
+
+
+
 <img width="295" height="522" alt="Screenshot 2026-11-28 132631" src="https://github.com/user-attachments/assets/93f0dd1c-82e0-46c8-9932-9c2708a0cf9b" />
 
+
+
 <img width="292" height="523" alt="Screenshot 2026-11-28 132618" src="https://github.com/user-attachments/assets/0c0c7743-b60f-4303-b8f2-71833a318c7e" />
+
+
 
 <img width="305" height="530" alt="Screenshot 2026-11-28 132608" src="https://github.com/user-attachments/assets/ba88cbec-4cd2-420c-b045-7b8e286271ee" />
 
